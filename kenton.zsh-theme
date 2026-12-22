@@ -3,7 +3,7 @@ function git_prompt_info() {
   echo "$(parse_git_dirty)$ZSH_THEME_GIT_PROMPT_PREFIX$(git_current_branch)$ZSH_THEME_GIT_PROMPT_SUFFIX"
 }
 
-PROMPT='%F{magenta}🕹  %F{blue}${PWD/#$HOME/~} $(git_prompt_info)%f'
+PROMPT='%F{magenta}%1{🕹%}  %F{blue}${PWD/#$HOME/~} $(git_prompt_info)%f'
 
 ZSH_THEME_GIT_PROMPT_PREFIX="["
 ZSH_THEME_GIT_PROMPT_SUFFIX="] %f"
